@@ -30,6 +30,17 @@ The original dataset was designed for object detection with bounding box annotat
   * Training Images
   * Testing Images
   * Bounding Box Annotations (CSV file)
+ 
+ Dataset
+
+The dataset used in this project is available at:
+
+🔗 Kaggle Dataset: https://www.kaggle.com/datasets/sshikamaru/car-object-detection
+
+📌 Note:
+
+Due to large file size, the dataset is not included in this repository.
+Please download it from the above link and place it in the required directory before running the project.
 
 ### 🔄 Dataset Transformation
 
